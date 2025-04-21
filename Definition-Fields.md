@@ -166,10 +166,12 @@ Note: if no Actions are specified, a Primary action will be created with all mod
 ### MaterialSpecificModifiers
 
 (Optional) Array of Material allowing the specification of different speed and HarvestRatio values against different categories of material.
-Material attributes
-Subtype - (Optional) SubtypeId of the material these values should apply to.
-Category - (Optional) Which category of materials these values should apply to.
-Valid values: Sand - Snow - Soil - Grass - Ice - Rock - Ore
-SpeedRatio - (Optional) Speed of the tool when work on this particular material (is multiplied by the base speed of the tool).
-HarvestRatio - (Optional, drills only) Harvest ratio of the tool when harvesting this particular material (is multiplied by the base harvest ratio of the tool).
+**Material attributes:**
+
+* Subtype - (Optional) SubtypeId of the material these values should apply to.
+* Category - (Optional) Which category of materials these values should apply to.
+* Valid values: Sand - Snow - Soil - Grass - Ice - Rock - Ore
+* SpeedRatio - (Optional) Speed of the tool when work on this particular material (is multiplied by the base speed of the tool).
+* HarvestRatio - (Optional, drills only) Harvest ratio of the tool when harvesting this particular material (is multiplied by the base harvest ratio of        the tool).
+
 Note: These modifiers currently only apply to drills, but may be expanded to other types of tools later.
