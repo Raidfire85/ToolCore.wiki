@@ -1,14 +1,24 @@
 ### Type
 
 (Attribute) What type(s) of tool this is - if multiple, the user will be able to switch between modes.
-Valid values: Drill - Grind  - Weld
+**Valid values:** 
+* Drill 
+* Grind  
+* Weld
 
 ***
 
 ### EffectShape
 
 Shape of the volume affected by the tool.
-Valid values: Sphere - Cylinder - Cone - Cuboid - Line - Ray
+**Valid values: **
+* Sphere
+* Cylinder
+* Cone
+* Cuboid
+* Line
+* Ray
+
 Note: Line will hit everything along its path, Ray will only hit the first item in its path.
 
 ***
