@@ -1,14 +1,14 @@
 ### Type
 
 (Attribute) What type(s) of tool this is - if multiple, the user will be able to switch between modes.
-Valid values: Drill - Grind - GrindDrill - Weld - WeldDrill - WeldGrind - Multi
+Valid values: Drill - Grind  - Weld
 
 ***
 
 ### EffectShape
 
 Shape of the volume affected by the tool.
-Valid values: Sphere - Cylinder - Cuboid - Line - Ray
+Valid values: Sphere - Cylinder - Cone - Cuboid - Line - Ray
 Note: Line will hit everything along its path, Ray will only hit the first item in its path.
 
 ***
@@ -16,22 +16,22 @@ Note: Line will hit everything along its path, Ray will only hit the first item 
 ### WorkOrder
 
 Order in which blocks/voxels are worked on in the tool volume.
-Valid values:
-Uniform - All objects are worked on simultaneously
-InsideOut - Objects nearest to the centre of the volume are worked on first
-OutsideIn - Objects farthest from the centre of the volume are worked on first
-Forward - Objects are worked on starting from the back of the volume and moving forward relative to the tool
-Backward - Objects are worked on starting from the front of the volume and moving backward relative to the tool
+**Valid values:**
+* Uniform - All objects are worked on simultaneously
+* InsideOut - Objects nearest to the centre of the volume are worked on first
+* OutsideIn - Objects farthest from the centre of the volume are worked on first
+* Forward - Objects are worked on starting from the back of the volume and moving forward relative to the tool
+* Backward - Objects are worked on starting from the front of the volume and moving backward relative to the tool
 
 ***
 
 ### WorkOrigin
 
 The location the tool volume should be centred at.
-Valid values:
-Centre - The volume will be centred on the centre of the block
-Emitter - The volume will be centred on the specified model dummy
-Hit - The volume will be centred on the first object hit directly in front of the tool
+**Valid values:**
+* Centre - The volume will be centred on the centre of the block
+* Emitter - The volume will be centred on the specified model dummy
+* Hit - The volume will be centred on the first object hit directly in front of the tool
 
 ***
 
@@ -147,12 +147,12 @@ Default value: false
 ### Action
 
 (Optional) Set of modifiers specific to a certain mouse function or UI selection. Up to two of these can be specified.
-Attributes:
-Type - which function to apply the modifiers to: Primary = left click, Secondary = right click
-SizeRatio - how much to multiply the size of the effect volume when this function is active: 1 = no change
-SpeedRatio - how much to multiply the speed of the tool by when this function is active: 1 = no change
-HarvestRatio - how much to multiply the harvest ratio of the tool by when this function is active: 1 = no change
-Note: if no Actions are specified, a Primary action will be created with all modifiers equal to 1.
+**Attributes:**
+* Type - which function to apply the modifiers to: Primary = left click, Secondary = right click
+* SizeRatio - how much to multiply the size of the effect volume when this function is active: 1 = no change
+* SpeedRatio - how much to multiply the speed of the tool by when this function is active: 1 = no change
+* HarvestRatio - how much to multiply the harvest ratio of the tool by when this function is active: 1 = no change
+* Note: if no Actions are specified, a Primary action will be created with all modifiers equal to 1.
 
 ***
 
