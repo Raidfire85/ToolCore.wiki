@@ -17,28 +17,28 @@
 
 (Optional) Specifies an animation to trigger on a subpart. Any number of these can be specified.
 
-## Subpart
+### Subpart
 
 (Required) Name of the subpart to apply the animation to. (Do not include the subpart_)
 
-## Type
+### Type
 
 (Required) Type of animation to apply.
 Valid values: Rotate - Linear - Hide - Unhide
 
-## Direction
+### Direction
 
 (Required for Rotate and Linear) A 3D vector defining the axis to move the subpart along or rotate it around.
 
-## Speed
+### Speed
 
 (Optional) Speed in metres/s (to move) or degrees/s (to rotate) the subpart.
 
-## Duration
+### Duration
 
 (Optional) Time in ticks to run the animation. If not preset or zero the animation will run indefinitely while the trigger is active.
 
-## WindupTime
+### WindupTime
 
 (Optional) Time in ticks to accelerate into the movement at the start of the animation (and out of it at the end).
 
@@ -48,13 +48,13 @@ Valid values: Rotate - Linear - Hide - Unhide
 
 ***
 
-## Name
+### Name
 
 (Required) This can be either the name of a specific particle effect to generate, or the SubtypeId of a Physical Material prefixed with MaterialProperties/ (i.e. MaterialProperties/ShipDrill) to generate different particles depending on the material being affected, per the ContactProperties section of the PhysicalMaterialDefinition.
 
 ***
 
-## Location
+### Location
 
 **(Required) Location to generate the particle effect at.**
 **Valid values:**
@@ -64,13 +64,13 @@ Valid values: Rotate - Linear - Hide - Unhide
 
 ***
 
-## Dummy
+### Dummy
 
 (Required if Location is Emitter) Name of the model dummy to spawn the particle relative to (if this is a subpart include the subpart_).
 
 ***
 
-## Offset
+### Offset
 
 (Optional) The vector by which to offset the particle effect from the location specified in Location.
 
@@ -81,13 +81,13 @@ Valid values: Rotate - Linear - Hide - Unhide
 (Optional) Specifies a beam effect to be drawn between two points. Any number of these can be specified. Mostly used for decorative beams
 Reason: Colors are defined in the xml.
 
-## Start
+### Start
 
 (Required) Name of the dummy to start the beam at.
 
 ***
 
-## EndLocation
+### EndLocation
 
 (Required) Location to end the beam at.
 **Valid values:**
@@ -97,33 +97,33 @@ Reason: Colors are defined in the xml.
 
 ***
 
-## End
+### End
 
 (Optional) Name of the dummy to end the beam at if using Emitter EndLocation.
 
 ***
 
-## Material
+### Material
 
 (Optional) Name of a transparent material to use for the beam. Default value: WeaponLaser
 
 ***
 
-## Width
+### Width
 
 (Optional) Width of the beam in metres.
 Default value: 0.5
 
 ***
 
-## Length
+### Length
 
 (Optional) Length of the beam in metres (only used if using Forward EndLocation. Not valid for MainBeam.
 Default value: 0
 
 ***
 
-## Color
+### Color
 
 (Optional) RGBA colour value for the beam. RGB fields cap at 255, Alpha values above 255 increase brightness/bloom.
 Default value: 255, 255, 255, 1000
@@ -137,13 +137,13 @@ Default value: 255, 255, 255, 1000
 
 ***
 
-## Start
+### Start
 
 (Required) Name of the dummy to start the beam at.
 
 ***
 
-## EndLocation
+### EndLocation
 
 (Required) Location to end the beam at.
 **Valid values:**
@@ -153,26 +153,26 @@ Default value: 255, 255, 255, 1000
 
 ***
 
-## End
+### End
 
 (Optional) Name of the dummy to end the beam at if using Emitter EndLocation.
 
 ***
 
-## Material
+### Material
 
 (Optional) Name of a transparent material to use for the beam. Default value: WeaponLaser
 
 ***
 
-## Width
+### Width
 
 (Optional) Width of the beam in metres.
 Default value: 0.5
 
 ***
 
-## Length
+### Length
 
 (Optional) Length of the beam in metres (only used if using Forward EndLocation.
 Default value: 0
@@ -184,6 +184,7 @@ Default value: 0
 (Optional) Specifies a sound to play. Only one of these can be specified per event.
 
 ***
-## Name
+
+### Name
 
 (Required) Either the name of a specific audio definition to play, or the SubtypeId of a Physical Material prefixed with MaterialProperties/ (i.e. MaterialProperties/ShipDrill) to play different sounds depending on the material being affected, per the ContactProperties section of the PhysicalMaterialDefinition.
