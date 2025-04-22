@@ -10,7 +10,7 @@ This is a framework that re-implements and extends the functions of tools in the
 * Greatly expanded animation and particle effect options
 
 **New additions `<- TBI(To be implemented)`**
-* Turrets toolbar action Targets(diplays what the turret is targeting block wise)
+* Turrets toolbar action Targets(diplays what the turret is targeting block wise explicitly for Weld/Grind Block tools)
 * WorkColor toolbar action toggle(On/Off)
 * Toolbar Actions - Increase/Decrease Range/Size(If enabled in definition)
 
