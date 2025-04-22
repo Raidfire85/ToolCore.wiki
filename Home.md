@@ -1,4 +1,4 @@
-# Welcome to the ToolCore wiki
+# Wiki Template TC
 
 This is a framework that re-implements and extends the functions of tools in the game Space Engineers. This allows for several improvements over vanilla:
 
