@@ -14,7 +14,7 @@ Shape of the volume affected by the tool.
 **Valid values: **
 * Sphere
 * Cylinder
-* Cone
+* Cone `<- Coming Soon`
 * Cuboid
 * Line
 * Ray
@@ -134,12 +134,14 @@ Default value: false
 ***
 
 ### RangeSlider
-(Optional) Control panel ui range slider between 0 and defined `Length` Used for tools that uses Line, Ray and Cylinder
+(Optional) Control panel ui range slider between 0 and defined `Length` Used for tools that uses Line, Ray and Cylinder `<- Coming Soon`
+Default value: `false`
 
 ***
 
 ### SizeSlider
-(Optional) Control panel ui size slider between 0 and defined `Radius` or if `halfextent` Used fr tools that uses Sphere, Cuboid
+(Optional) Control panel ui size slider between 0 and defined `Radius` or if `halfextent` Used fr tools that uses Sphere, Cuboid `<- Coming Soon`
+Default value: `false`
 
 ***
 
