@@ -14,7 +14,7 @@ Shape of the volume affected by the tool.
 **Valid values: **
 * Sphere
 * Cylinder
-* Cone `<- TBI(Too be implemented)`
+* Cone `<- TBI(To be implemented)`
 * Cuboid
 * Line
 * Ray
@@ -142,14 +142,16 @@ Default value: `false`
 ***
 
 ### RangeSlider
-(Optional) Control panel ui range slider between 0 and defined `Length` Used for tools that uses Line, Ray and Cylinder `<- TBI(Too be implemented)`
+(Optional) Control panel ui range slider between 0 and defined `Length` Used for tools that uses Line, Ray and Cylinder 
+`<- TBI(To be implemented)`
 
 Default value: `false`
 
 ***
 
 ### SizeSlider
-(Optional) Control panel ui size slider between 0 and defined `Radius` or if `halfextent` Used fr tools that uses Sphere, Cuboid `<- TBI(Too be implemented)`
+(Optional) Control panel ui size slider between 0 and defined `Radius` or if `halfextent` Used fr tools that uses Sphere, Cuboid 
+`<- TBI(To be implemented)`
 
 Default value: `false`
 
