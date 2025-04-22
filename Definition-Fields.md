@@ -14,7 +14,7 @@ Shape of the volume affected by the tool.
 **Valid values: **
 * Sphere
 * Cylinder
-* Cone `<- Coming Soon`
+* Cone `<- TBI(Too be implemented)`
 * Cuboid
 * Line
 * Ray
@@ -48,7 +48,7 @@ The location the tool volume should be centred at.
 ### Emitter
 
 (Optional) The name of the dummy to centre the tool volume on, if applicable.
-(If this is a subpart, include the "subpart_" in the name.)
+(If this is a subpart, include the "`subpart_`" in the name.)
 
 ***
 
@@ -80,67 +80,77 @@ The length of the volume, or max distance from the emitter.
 ### Speed
 
 (Optional) The working speed of the tool - a value of 1 equates to normal weld/grind speed, or one meter of voxel per pass.
-Default value: 1
+
+Default value: `1`
 
 ***
 
 ### HarvestRatio
 
 (Optional, for drills) Effectiveness of ore harvesting from voxels - 1 is 100%, 0 = 0% or no ore harvested.
-Default value: 1
+
+Default value: `1`
 
 ***
 
 ### WorkRate
 
 (Optional) Maximum number of blocks the tool can work on at once.
-Default value: int.MaxValue
+
+Default value: `int.MaxValue`
 
 ***
 
 ### UpdateInterval
 
 (Optional) Number of ticks between tool updates (60 ticks = 1 second). This is approximately 90 for vanilla drills and 20 for other vanilla tools.
-Default value: 20
+
+Default value: `20`
 
 ***
 
 ### IdlePower
 
 (Optional) Power draw in MW while the tool is enabled but not activated.
-Default value: 0
+
+Default value: `0`
 
 ***
 
 ### ActivePower
 
 (Optional) Power draw in MW while the tool is activated.
-Default value: 1
+
+Default value: `1`
 
 ***
 
 ### DamageCharacters
 
 (Optional) Whether the tool should damage characters in its effect volume.
-Default value: true
+
+Default value: `true`
 
 ***
 
 ### PickUpFloatings
 
 (Optional) Whether the tool should pick up floating objects in the work area or destroy them.
-Default value: false
+
+Default value: `false`
 
 ***
 
 ### RangeSlider
-(Optional) Control panel ui range slider between 0 and defined `Length` Used for tools that uses Line, Ray and Cylinder `<- Coming Soon`
+(Optional) Control panel ui range slider between 0 and defined `Length` Used for tools that uses Line, Ray and Cylinder `<- TBI(Too be implemented)`
+
 Default value: `false`
 
 ***
 
 ### SizeSlider
-(Optional) Control panel ui size slider between 0 and defined `Radius` or if `halfextent` Used fr tools that uses Sphere, Cuboid `<- Coming Soon`
+(Optional) Control panel ui size slider between 0 and defined `Radius` or if `halfextent` Used fr tools that uses Sphere, Cuboid `<- TBI(Too be implemented)`
+
 Default value: `false`
 
 ***
@@ -148,21 +158,24 @@ Default value: `false`
 ### AffectOwnGrid
 
 (Optional) Whether the tool should be able to affect its own grid.
-Default value: false
+
+Default value: `false`
 
 ***
 
 ### CacheBlocks
 
 (Optional) Whether previously worked on blocks should be cached and worked on until complete, regardless of whether they remain in the work area.
-Default value: false
+
+Default value: `false`
 
 ***
 
 ### Debug
 
 (Optional) Whether debug display should be enabled for tools of this type - only recommended for development use.
-Default value: false
+
+Default value: `false`
 
 ***
 
