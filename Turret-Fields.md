@@ -15,7 +15,7 @@ Default value: `1`
 
 ### Name
 
-(Required) Name of the subpart to look for. (Do not include the subpart_)
+(Required) Name of the subpart to look for. (Do not include the `subpart_`)
 
 ### RotationAxis
 
