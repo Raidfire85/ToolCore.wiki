@@ -87,7 +87,7 @@ This is an example definition for a multi-tool with Weld, Grind, and Drill funct
                 </MaterialSpecificModifiers>
             </ToolValues>
 
-            <ToolValues Type="Grind Drill">
+            <ToolValues Type="Grind">
                 <EffectShape>Line</EffectShape>
                 <WorkOrder>Forward</WorkOrder>
                 <WorkOrigin>Emitter</WorkOrigin>
