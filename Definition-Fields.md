@@ -133,6 +133,16 @@ Default value: false
 
 ***
 
+### RangeSlider
+(Optional) Control panel ui range slider between 0 and defined `Length` Used for tools that uses Line, Ray and Cylinder
+
+***
+
+### SizeSlider
+(Optional) Control panel ui size slider between 0 and defined `Radius` or if `halfextent` Used fr tools that uses Sphere, Cuboid
+
+***
+
 ### AffectOwnGrid
 
 (Optional) Whether the tool should be able to affect its own grid.
