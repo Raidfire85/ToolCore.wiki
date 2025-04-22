@@ -196,7 +196,7 @@ Default value: `false`
 ### Event
 
 (Optional) Structure specifying animations and other effects tied to specific events. A maximum of one of these can be specified per event.
-[See page on Event fields](https://github.com/Ash-LikeSnow/ToolCore/wiki/Event-Fields)
+[See page on Event fields](https://github.com/Raidfire85/ToolCore/wiki/Event-Fields)
 
 ***
 
