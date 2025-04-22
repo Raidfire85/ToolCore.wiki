@@ -1,8 +1,8 @@
-## Welcome to the ToolCore wiki
+# Welcome to the ToolCore wiki
 
 This is a framework that re-implements and extends the functions of tools in the game Space Engineers. This allows for several improvements over vanilla:
 
-### Info:
+**Info:**
 * Different shaped tool effect areas (sphere, cuboid, cylinder, beam, cone etc.)
 * Multiple tool types in one block
 * Definable tool speed
