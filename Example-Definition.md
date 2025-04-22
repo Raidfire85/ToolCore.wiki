@@ -1,6 +1,6 @@
 This is an example definition for a multi-tool with Weld, Grind, and Drill functionality. The Grind and Drill modes share the same definition, and so will have the same settings and animations. The Weld mode has a separate definition with different settings. Of course, this is only an example - you could create a tool that has only one definition, or three.
 
-`<?xml version="1.0" encoding="utf-8"?>
+```<?xml version="1.0" encoding="utf-8"?>
 <Definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
     <CubeBlocks>
         <Definition xsi:type="MyObjectBuilder_ConveyorSorterDefinition">
@@ -164,4 +164,4 @@ This is an example definition for a multi-tool with Weld, Grind, and Drill funct
             <IsAirTight>true</IsAirTight>
         </Definition>
     </CubeBlocks>
-</Definitions>`
+</Definitions>```
