@@ -130,7 +130,7 @@ Default value: 255, 255, 255, 1000
 
 ***
 
-# MainBeam
+# MainBeam `<- Coming Soon`
 
 (Optional) Specifies a main beam effect you would want to use as your main beam. Does not have a defined color parameter because its dynamicly done 
  in the control panel of the tool.
